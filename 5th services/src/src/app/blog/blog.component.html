@@ -1,0 +1,54 @@
+<header class="py-sm-3 pt-3 pb-2">
+	<div class="container">
+			<div id="logo">
+				<h1> <a href="index.html"><span class="fa fa-cutlery" aria-hidden="true"></span> Crispy</a></h1>
+			</div>
+		<!-- nav -->
+		<nav class="d-lg-flex">
+
+			<label for="drop" class="toggle"><span class="fa fa-bars"></span></label>
+			<input type="checkbox" id="drop" />
+			<ul class="menu mt-2 ml-auto">
+				<li class="active"><a href="index.html">Home</a></li>
+				<li class=""><a href="about.html">About Us</a></li>
+				<li class=""><a href="services.html">Services</a></li>
+				<li class=""><a href="gallery.html">Gallery</a></li>
+				<li class=""><a href="blog.html">Blog</a></li>
+				<li class=""><a href="contact.html">Contact Us</a></li>
+			</ul>
+			<div class="login-icon ml-2">
+				<a class="user" href="#"> Call Us</a>
+			</div>
+		</nav>
+		<div class="clear"></div>
+		<!-- //nav -->
+	</div>
+</header>
+<!-- //header -->
+
+<!-- banner -->
+<div class="innerpage-banner" id="home">
+	<div class="inner-page-layer">
+	</div>
+</div>
+<!-- //banner -->
+
+<!-- blog -->
+<section class="blog py-5">
+	<div class="container py-md-3">
+		<h2 class="heading text-center mb-sm-5 mb-4">Crispy blog </h2>
+		<div class="row blog-grids head" *ngFor="let data of fNewsData">
+			<div class="col-lg-7 mb-lg-5 blog-img1">
+				<img [src]="data.urlToImage" alt="" class="img-fluid"/>
+				<a href="single.html">{{data.title}}</a>
+			</div>
+			<div class="col-lg-5 mb-lg-5 mb-4">
+				<h5>March 3, 2019.</h5>
+				<h4 class="my-3">Nullam dui mi, vulputate ac</h4>
+				<p class="my-3">{{data.content}}</p>
+				<a href="single.html" class="btn-banner"> View Post </a>
+			</div>
+			
+		</div>
+	</div>
+</section>

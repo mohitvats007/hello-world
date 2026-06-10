@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	
+<!-- 	<input type="text" name="abc" id="one" onkeyup="add()"><br><br>
+	<input type="text" name="xyz" id="two"><br><br> -->
+	<!-- <button onclick="add()"> add </button><br><br>
+	<input type="text" name="" id="res"> -->
+	
+
+	<!-- <script type="text/javascript">
+		
+		function add()
+		{
+			// var a=document.getElementById('one').value;
+			// var b=document.getElementById('two').value;
+			// var c=parseInt(a)+parseInt(b);
+			// document.getElementById('res').value=c
+
+
+			var a=document.getElementById('one').value;
+			var b=69.93*a;
+			document.getElementById('two').value=b
+
+		}
+	</script> -->
+
+
+	<form name="myform" onsubmit="return validate()">
+
+		name: <input type="text" name="name"><br><br>
+		email: <input type="email" name="email" required><br><br>
+		mob: <input type="text" name="mob"><br><br>
+		<input type="submit" name="" value="login">
+		
+	</form>
+
+	<script type="text/javascript">
+		
+		function validate()
+		{
+			if(document.myform.name.value=="")
+			{
+				alert("enter your name plz");
+				return false
+			}
+			var email=document.myform.email.value;
+			at=email.indexOf('@')
+			dot=email.lastIndexOf('.')
+
+			if(document.myform.email.value=="" || at<4 || (dot-at)<4)
+			{
+				alert("enter your valid email plz");
+				return false
+			}
+			if(document.myform.mob.value=="" || isNaN(document.myform.mob.value) || document.myform.mob.value.length!=10)
+			{
+				alert("enter your mob plz");
+				return false
+			}
+			return true
+		}
+	</script>
+
+
+</body>
+</html>
